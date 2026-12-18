@@ -1,0 +1,4 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": { "layer0": "sons_of_pervouralsk:item/chips" }
+}

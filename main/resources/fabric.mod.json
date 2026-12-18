@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "sons_of_pervouralsk",
+	"version": "${version}",
+	"name": "Sons of Pervouralsk",
+	"description": "Сетевой мод про баньку, печь, трезвость и давление. Держи баланс, сынок!",
+	"authors": ["Sons of Pervouralsk Team"],
+	"contact": {},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["ru.sonsofpervouralsk.SonsOfPervouralsk"],
+		"client": ["ru.sonsofpervouralsk.client.SonsOfPervouralskClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.0",
+		"minecraft": "~26.2",
+		"fabric-api": "*",
+		"java": ">=25"
+	}
+}
